@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAN Hear  AMAN | Final Fixed Version</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 26, 77, 0.8), rgba(0, 26, 77, 0.8)), 
+                        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Newsletter button height fix */
+        .news-input { height: 48px !important; }
+        .news-btn { height: 48px !important; }
+    </style>
+</head>
+<body class="font-sans bg-[#000b1d] text-white">
+
+    <nav class="absolute top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 bg-transparent">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-cyan-400 rounded-full flex items-center justify-center font-bold text-[#000b1d]">C</div>
+            <span class="text-2xl font-bold tracking-tight text-white">connect<span class="text-orange-500">hear</span></span>
+        </div>
+        <ul class="hidden lg:flex items-center gap-8 text-sm font-semibold uppercase tracking-wider">
+            <li class="text-cyan-400 border-b-2 border-orange-500 pb-1"><a href="#">Home</a></li>
+            <li class="hover:text-cyan-400 transition"><a href="#about">About Us</a></li>
+            <li class="hover:text-cyan-400 transition"><a href="#interpreters">Interpreters</a></li>
+            <li class="hover:text-cyan-400 transition"><a href="#">Services</a></li>
+            <li class="hover:text-cyan-400 transition"><a href="#">ConnectTV</a></li>
+            <li class="hover:text-cyan-400 transition"><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center hero-bg px-4 py-20">
+        <h1 class="text-4xl md:text-7xl font-bold mb-10 max-w-5xl leading-tight">
+            Connecting the deaf <br class="hidden md:block"> to the world
+        </h1>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-6xl mb-12 px-4">
+            <button class="bg-cyan-500/20 hover:bg-cyan-500 border border-cyan-400/50 text-white py-4 px-2 rounded-md font-semibold transition backdrop-blur-md text-sm">Book an Interpreter</button>
+            <button class="bg-cyan-500/20 hover:bg-cyan-500 border border-cyan-400/50 text-white py-4 px-2 rounded-md font-semibold transition backdrop-blur-md text-sm">Translate Content</button>
+            <button class="bg-cyan-500/20 hover:bg-cyan-500 border border-cyan-400/50 text-white py-4 px-2 rounded-md font-semibold transition backdrop-blur-md text-sm">Learn Sign Language</button>
+            <button class="bg-cyan-500/20 hover:bg-cyan-500 border border-cyan-400/50 text-white py-4 px-2 rounded-md font-semibold transition backdrop-blur-md text-sm">Collaborate with us</button>
+        </div>
+
+        <div class="w-full max-w-md px-4 mt-4">
+            <p class="text-white text-base font-semibold mb-4 text-left">Sign up for our newsletter</p>
+            <div class="flex items-center">
+                <input type="email" placeholder="Email*" 
+                       class="news-input flex-grow bg-transparent border-2 border-white px-4 text-white placeholder-white outline-none focus:border-cyan-400 transition">
+                <button class="news-btn bg-cyan-400 text-[#000b1d] w-12 flex items-center justify-center font-bold text-xl hover:bg-cyan-300 transition">
+                    &gt;
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-[#000b1d] py-20 border-b border-gray-900">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2 text-left">
+                    <div class="flex items-center gap-4 mb-6">
+                        <h2 class="text-4xl md:text-5xl font-bold">About Us</h2>
+                        <div class="h-[1px] w-12 bg-gray-600"></div>
+                        <span class="text-cyan-400 text-[10px] font-bold tracking-widest uppercase">A Glimpse Through Our Journey</span>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-8 max-w-xl">ConnectHear AMAN is a social start-up working for sign language accessibility and deaf-inclusion in Pakistan.</p>
+                    <button class="bg-cyan-500 hover:bg-cyan-400 text-[#000b1d] px-8 py-3 rounded-md font-bold uppercase text-xs">Find out more</button>
+                </div>
+                <div class="lg:w-1/2 w-full">
+                    <img src="data:image/jpeg;base64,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" class="rounded-xl shadow-2xl w-full h-[300px] object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="interpreters" class="bg-[#000b1d] py-20 border-b border-gray-900">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="flex flex-col lg:flex-row items-start gap-12">
+                <div class="lg:w-1/2 text-left">
+                    <div class="flex items-center gap-4 mb-6">
+                        <h2 class="text-4xl md:text-5xl font-bold">Interpreters</h2>
+                        <div class="h-[1px] w-12 bg-gray-600"></div>
+                        <span class="text-cyan-400 text-[10px] font-bold tracking-widest uppercase">Certified Sign Language Interpreters</span>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-8 max-w-xl">We provide professional interpreters for quality translation services.</p>
+                    <button class="bg-cyan-500 hover:bg-cyan-400 text-[#000b1d] px-8 py-3 rounded-md font-bold text-xs">Meet our Interpreters</button>
+                </div>
+                <div class="lg:w-1/2 w-full">
+                    <img src="https://static.wixstatic.com/media/a5a697_ff2385142f054268952d95c33ea92415~mv2_d_5374_2976_s_4_2.jpg/v1/fill/w_1318,h_724,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/a5a697_ff2385142f054268952d95c33ea92415~mv2_d_5374_2976_s_4_2.jpg" class="rounded-xl shadow-2xl w-full h-[300px] object-cover border border-gray-800">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="bg-[#1fb6c3] py-4 text-[#000b1d] font-bold text-[12px]">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+                <span>© 2026 by ConnectHear AMAN </span>
+                <div class="flex flex-wrap justify-center gap-4 uppercase">
+                    <a href="#">FAQs</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        
+</body>
+</html>
